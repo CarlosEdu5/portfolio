@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>
+      Carlos Eduardo — Estudante de Engenharia de Software | Digital Universe
+    </title>
+    <meta
+      name="description"
+      content="Portfólio interativo de Carlos Eduardo, estudante de Engenharia de Software e aspirante a Desenvolvedor Frontend. Projetos, tecnologias, currículo e contato."
+    />
+    <meta name="theme-color" content="#050204" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="Carlos Eduardo // Digital Universe" />
+    <meta
+      property="og:description"
+      content="Estudante de Engenharia de Software e aspirante a Desenvolvedor Frontend. Explore o universo."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23050204'/><text x='16' y='24' font-size='22' text-anchor='middle' fill='%23b3283f' font-family='serif' font-weight='700'>C</text></svg>"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Syne:wght@700;800&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <noscript
+      ><style>
+        .loader,
+        .top {
+          display: none;
+        }
+        body {
+          overflow: auto;
+        }
+        #map {
+          position: static;
+          padding: 24px;
+        }
+      </style></noscript
+    >
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Carlos Eduardo",
+        "jobTitle": "Estudante de Engenharia de Software",
+        "knowsAbout": ["HTML", "CSS", "JavaScript"]
+      }
+    </script>
+  </head>
+  <body>
+    <div class="loader" id="loader" role="status">
+      <svg class="loader-lines" viewBox="0 0 400 400" aria-hidden="true">
+        <circle cx="200" cy="200" r="150" />
+        <circle cx="200" cy="200" r="96" />
+        <path d="M200 20V380M20 200H380" />
+      </svg>
+      <div class="loader-name">CARLOS EDUARDO</div>
+      <div class="loader-log" id="loaderLog"></div>
+      <button class="skip" id="skip" type="button">Pular ↵</button>
+    </div>
+
+    <header class="top">
+      <a class="brand" href="./" id="brand" aria-label="Voltar ao mapa"
+        ><img src="assets/logo.svg" alt="Carlos"
+      /></a>
+      <nav class="tools" aria-label="Ferramentas">
+        <button type="button" data-act="palette" data-mag>
+          Comandos <kbd>Ctrl K</kbd>
+        </button>
+        <button type="button" data-act="terminal" data-mag>
+          Terminal <kbd>`</kbd>
+        </button>
+      </nav>
+    </header>
+
+    <main id="map" aria-label="Mapa interativo">
+      <h1 class="sr">
+        Carlos Eduardo — Estudante de Engenharia de Software e aspirante a
+        Desenvolvedor Frontend
+      </h1>
+      <canvas id="universe" aria-hidden="true"></canvas>
+      <img class="core" src="assets/logo.svg" alt="" aria-hidden="true" />
+      <div id="nodes"></div>
+      <p class="hint" id="hint">
+        Escolha um planeta · Tab ou setas para navegar · Ctrl K para comandos
+      </p>
+      <noscript
+        ><p>
+          Carlos Eduardo — Estudante de Engenharia de Software e aspirante a
+          Desenvolvedor Frontend. Contato: elcarloseduardo3@gmail.com ·
+          linkedin.com/in/carlos-eduardo-95a13a302. Ative o JavaScript para
+          explorar o universo.
+        </p></noscript
+      >
+    </main>
+
+    <section
+      class="panel"
+      id="panel"
+      hidden
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="panelTitle"
+    >
+      <div class="progress"><i id="prog"></i></div>
+      <div class="panel-bar">
+        <button type="button" class="back" id="back">← Mapa</button
+        ><span class="code" id="panelCode"></span>
+      </div>
+      <div class="panel-body" id="panelBody" tabindex="-1"></div>
+    </section>
+
+    <div
+      class="overlay"
+      id="palette"
+      hidden
+      role="dialog"
+      aria-modal="true"
+      aria-label="Paleta de comandos"
+    >
+      <div class="box">
+        <input
+          id="palIn"
+          type="text"
+          placeholder="Digite um destino ou comando…"
+          autocomplete="off"
+          aria-label="Buscar comando"
+        />
+        <ul id="palList" role="listbox"></ul>
+      </div>
+    </div>
+
+    <div
+      class="overlay"
+      id="term"
+      hidden
+      role="dialog"
+      aria-modal="true"
+      aria-label="Terminal"
+    >
+      <div class="box">
+        <div id="termOut" aria-live="polite"></div>
+        <label class="prompt"
+          ><span>carlos@universe:~$</span
+          ><input
+            id="termIn"
+            type="text"
+            autocomplete="off"
+            spellcheck="false"
+            aria-label="Comando"
+        /></label>
+      </div>
+    </div>
+
+    <div class="ring" id="ring" aria-hidden="true"></div>
+    <script src="js/data.js"></script>
+    <script src="js/universe.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
