@@ -39,7 +39,7 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;600;700&display=swap"
     />
-    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/style.css?v=20261210" />
   </head>
   <body>
     <div id="bar"></div>
@@ -58,6 +58,7 @@
           ><a href="index.html#portfolio">Portfólio</a
           ><a href="index.html#planos">Planos</a
           ><a href="index.html#faq">Dúvidas</a
+          ><a href="sobre.html">Sobre</a
           ><a class="cta" href="index.html#contato">Contato</a>
         </nav>
       </div>
@@ -65,7 +66,7 @@
     <main id="conteudo">
       <div class="wrap doc">
         <h1>Política de Privacidade</h1>
-        <small>Última atualização: 18/11/2026</small>
+        <small>Última atualização: 10/12/2026</small>
         <p>
           Esta política explica como a Cantus Faber trata dados pessoais, de
           acordo com a Lei Geral de Proteção de Dados (Lei 13.709/2018, a LGPD).
@@ -80,7 +81,14 @@
           <li>
             <b>Dados que você nos envia</b> pelo formulário do site, por e-mail
             ou WhatsApp: nome, e-mail, telefone (opcional), plano de interesse e
-            o conteúdo da mensagem.
+            o conteúdo da mensagem. Junto com a mensagem, guardamos a prova do
+            seu consentimento (data, hora e versão desta política).
+          </li>
+          <li>
+            <b>Dados técnicos de segurança</b>: para barrar spam e abuso no
+            formulário, usamos uma versão embaralhada (hash) do seu endereço de
+            rede, que não permite saber qual é o endereço original. Ela fica
+            guardada por poucas horas e depois é apagada.
           </li>
           <li>
             <b>Dados de navegação</b>, apenas se você aceitar cookies opcionais:
@@ -88,8 +96,8 @@
             agregada.
           </li>
           <li>
-            <b>Preferência de cookies</b>: guardamos a sua escolha no seu
-            próprio navegador.
+            <b>Preferência de cookies</b>: guardamos a sua escolha (aceitar ou
+            recusar, com data e versão do aviso) no seu próprio navegador.
           </li>
         </ul>
         <h2>Para que usamos</h2>
@@ -108,8 +116,9 @@
         <p>
           Não vendemos dados. Usamos prestadores que ajudam a operar o site,
           como hospedagem, e-mail, WhatsApp e, se você aceitar, ferramenta de
-          análise: Netlify (hospedagem e recebimento do formulário), Google
-          Fonts (fontes do site), Google/Gmail (e-mail) e WhatsApp/Meta
+          análise: Cloudflare (hospedagem do site, recebimento do formulário e
+          banco de dados), Google Fonts (fontes do site, que recebem o seu
+          endereço de rede ao carregar a página), Google/Gmail (e-mail) e WhatsApp/Meta
           (conversas). Eles só tratam os dados para prestar o serviço. Se algum
           deles estiver fora do Brasil, a transferência segue a LGPD.
         </p>
@@ -131,12 +140,14 @@
         <p>
           O site funciona sem cookies opcionais. Os cookies de análise só são
           ativados se você clicar em “Aceitar” no aviso. Para mudar de ideia,
-          limpe os dados do site no seu navegador e o aviso aparecerá de novo.
+          clique em “Preferências de cookies” no rodapé do site e escolha de
+          novo.
         </p>
         <h2>Segurança</h2>
         <p>
-          Usamos conexão segura (HTTPS) e limitamos o acesso aos dados a quem
-          precisa deles.
+          Usamos conexão segura (HTTPS), validamos tudo o que chega pelo
+          formulário no servidor, limitamos tentativas repetidas e deixamos o
+          acesso aos dados somente com quem precisa deles.
         </p>
         <h2>Mudanças nesta política</h2>
         <p>
@@ -161,7 +172,11 @@
           <a href="index.html#portfolio">Portfólio</a
           ><a href="index.html#planos">Planos</a
           ><a href="privacidade.html">Política de Privacidade</a
-          ><a href="termos.html">Termos de Uso</a>
+          ><a href="termos.html">Termos de Uso</a
+          ><a href="sobre.html">Sobre mim</a
+          ><button type="button" class="linklike" data-cookies>
+            Preferências de cookies
+          </button>
         </div>
         <div>
           <a href="mailto:cantusfaber@gmail.com">cantusfaber@gmail.com</a
@@ -171,7 +186,7 @@
         </div>
       </div>
     </footer>
-    <script src="assets/js/portfolio.js"></script>
-    <script src="assets/js/app.js" defer></script>
+    <script src="assets/js/portfolio.js?v=20261210"></script>
+    <script src="assets/js/app.js?v=20261210" defer></script>
   </body>
 </html>
